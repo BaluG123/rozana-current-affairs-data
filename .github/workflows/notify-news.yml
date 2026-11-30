@@ -1,0 +1,87 @@
+name: Notify Rozana readers when news is published
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.json'
+
+permissions:
+  contents: read
+
+jobs:
+  notify-readers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out content repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find added or updated daily editions
+        id: editions
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          if [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            changed_files="$(git ls-tree -r --name-only "$HEAD_SHA")"
+          else
+            changed_files="$(git diff --name-only "$BEFORE_SHA" "$HEAD_SHA")"
+          fi
+
+          dates="$(printf '%s\n' "$changed_files" \
+            | sed -nE 's#^([0-9]{4}-[0-9]{2}-[0-9]{2})\.json$#\1#p' \
+            | sort -u \
+            | jq -R -s -c 'split("\n") | map(select(length > 0) | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")))')"
+
+          echo "dates=$dates" >> "$GITHUB_OUTPUT"
+          if [[ "$dates" == "[]" ]]; then
+            echo "No root-level dated edition JSON files changed."
+          else
+            echo "Will notify readers for: $dates"
+          fi
+
+      - name: Authenticate to Firebase project
+        if: steps.editions.outputs.dates != '[]'
+        uses: google-github-actions/auth@v3
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+
+      - name: Set up Google Cloud SDK
+        if: steps.editions.outputs.dates != '[]'
+        uses: google-github-actions/setup-gcloud@v2
+        with:
+          project_id: rozana-b6927
+
+      - name: Send notification through FCM HTTP v1
+        if: steps.editions.outputs.dates != '[]'
+        env:
+          EDITION_DATES: ${{ steps.editions.outputs.dates }}
+        shell: bash
+        run: |
+          edition_count="$(jq 'length' <<< "$EDITION_DATES")"
+          if [[ "$edition_count" == "1" ]]; then
+            date="$(jq -r '.[0]' <<< "$EDITION_DATES")"
+            title="Rozana: today's current affairs are ready | आज की खबरें तैयार हैं"
+            body="$date edition • Read the important updates now | आज का संस्करण पढ़ें"
+          else
+            title="Rozana: $edition_count new editions are ready | $edition_count नए संस्करण उपलब्ध हैं"
+            body="Catch up on $edition_count days of current affairs | $edition_count दिनों की खबरें पढ़ें"
+          fi
+
+          access_token="$(gcloud auth print-access-token)"
+          jq -n \
+            --arg title "$title" \
+            --arg body "$body" \
+            --arg dates "$EDITION_DATES" \
+            '{message:{topic:"rozana-news",notification:{title:$title,body:$body},data:{type:"news_update",dates:$dates},android:{priority:"HIGH"}}}' \
+            > /tmp/rozana-fcm-payload.json
+
+          curl --fail-with-body --silent --show-error \
+            --retry 3 --retry-delay 2 \
+            -X POST "https://fcm.googleapis.com/v1/projects/rozana-b6927/messages:send" \
+            -H "Authorization: Bearer $access_token" \
+            -H 'Content-Type: application/json; UTF-8' \
+            --data-binary @/tmp/rozana-fcm-payload.json
