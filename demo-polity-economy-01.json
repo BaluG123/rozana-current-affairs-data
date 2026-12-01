@@ -1,0 +1,115 @@
+{
+  "id": "demo-polity-economy-01",
+  "version": 1,
+  "title": "Demo mock: Polity, Economy & Environment",
+  "title_hi": "डेमो मॉक: राजव्यवस्था, अर्थव्यवस्था और पर्यावरण",
+  "category": "Static GK",
+  "category_hi": "स्थैतिक सामान्य ज्ञान",
+  "durationMin": 8,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.66,
+  "instructions": "Each correct answer gives 2 marks. Each wrong answer deducts 0.66 marks. Unanswered questions carry no penalty.",
+  "instructions_hi": "प्रत्येक सही उत्तर पर 2 अंक मिलेंगे। प्रत्येक गलत उत्तर पर 0.66 अंक कटेंगे। छोड़े गए प्रश्नों पर कोई दंड नहीं है।",
+  "questions": [
+    {
+      "id": "q1", "topic": "Polity",
+      "question": "Which Article of the Indian Constitution deals with the protection of life and personal liberty?",
+      "question_hi": "भारतीय संविधान का कौन-सा अनुच्छेद प्राण और दैहिक स्वतंत्रता के संरक्षण से संबंधित है?",
+      "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+      "options_hi": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+      "correctAnswer": 2,
+      "explanation": "Article 21 says no person shall be deprived of life or personal liberty except according to procedure established by law.",
+      "explanation_hi": "अनुच्छेद 21 कहता है कि किसी व्यक्ति को विधि द्वारा स्थापित प्रक्रिया के अनुसार ही प्राण या दैहिक स्वतंत्रता से वंचित किया जाएगा।"
+    },
+    {
+      "id": "q2", "topic": "Polity",
+      "question": "Fundamental Duties were added to the Constitution by which amendment?",
+      "question_hi": "मौलिक कर्तव्य किस संशोधन द्वारा संविधान में जोड़े गए?",
+      "options": ["24th Amendment", "42nd Amendment", "44th Amendment", "52nd Amendment"],
+      "options_hi": ["24वाँ संशोधन", "42वाँ संशोधन", "44वाँ संशोधन", "52वाँ संशोधन"],
+      "correctAnswer": 1,
+      "explanation": "The 42nd Amendment Act, 1976 added Part IV-A (Article 51A) on Fundamental Duties, based on the Swaran Singh Committee's recommendations.",
+      "explanation_hi": "42वें संशोधन अधिनियम, 1976 ने स्वर्ण सिंह समिति की सिफ़ारिशों के आधार पर भाग IV-क (अनुच्छेद 51क) जोड़ा।"
+    },
+    {
+      "id": "q3", "topic": "Polity",
+      "question": "What is the maximum strength of the Rajya Sabha as provided in the Constitution?",
+      "question_hi": "संविधान के अनुसार राज्यसभा की अधिकतम सदस्य संख्या कितनी है?",
+      "options": ["238", "245", "250", "552"],
+      "options_hi": ["238", "245", "250", "552"],
+      "correctAnswer": 2,
+      "explanation": "Article 80 fixes the maximum at 250: up to 238 representatives of States and Union Territories plus 12 members nominated by the President.",
+      "explanation_hi": "अनुच्छेद 80 अधिकतम संख्या 250 तय करता है: राज्यों व केंद्रशासित प्रदेशों के अधिकतम 238 प्रतिनिधि और राष्ट्रपति द्वारा मनोनीत 12 सदस्य।"
+    },
+    {
+      "id": "q4", "topic": "Polity",
+      "question": "Who appoints the Chief Election Commissioner of India?",
+      "question_hi": "भारत के मुख्य निर्वाचन आयुक्त की नियुक्ति कौन करता है?",
+      "options": ["The Prime Minister", "The President", "The Chief Justice of India", "The Parliament"],
+      "options_hi": ["प्रधानमंत्री", "राष्ट्रपति", "भारत के मुख्य न्यायाधीश", "संसद"],
+      "correctAnswer": 1,
+      "explanation": "Under Article 324, the Chief Election Commissioner and other Election Commissioners are appointed by the President.",
+      "explanation_hi": "अनुच्छेद 324 के तहत मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्तों की नियुक्ति राष्ट्रपति करते हैं।"
+    },
+    {
+      "id": "q5", "topic": "Economy",
+      "question": "In which year was the Reserve Bank of India established?",
+      "question_hi": "भारतीय रिज़र्व बैंक की स्थापना किस वर्ष हुई थी?",
+      "options": ["1935", "1947", "1949", "1969"],
+      "options_hi": ["1935", "1947", "1949", "1969"],
+      "correctAnswer": 0,
+      "explanation": "The RBI was established on 1 April 1935 under the RBI Act, 1934, and was nationalised in 1949.",
+      "explanation_hi": "आरबीआई की स्थापना आरबीआई अधिनियम, 1934 के तहत 1 अप्रैल 1935 को हुई और 1949 में इसका राष्ट्रीयकरण हुआ।"
+    },
+    {
+      "id": "q6", "topic": "Environment",
+      "question": "The Ramsar Convention is associated with the conservation of:",
+      "question_hi": "रामसर सम्मेलन किसके संरक्षण से जुड़ा है?",
+      "options": ["Wetlands", "Migratory birds only", "Ozone layer", "Desertification"],
+      "options_hi": ["आर्द्रभूमि", "केवल प्रवासी पक्षी", "ओज़ोन परत", "मरुस्थलीकरण"],
+      "correctAnswer": 0,
+      "explanation": "The Ramsar Convention (1971, Ramsar, Iran) is an international treaty for the conservation and wise use of wetlands.",
+      "explanation_hi": "रामसर सम्मेलन (1971, रामसर, ईरान) आर्द्रभूमियों के संरक्षण और विवेकपूर्ण उपयोग की अंतरराष्ट्रीय संधि है।"
+    },
+    {
+      "id": "q7", "topic": "Science & Tech",
+      "question": "Where is the headquarters of the Indian Space Research Organisation (ISRO)?",
+      "question_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) का मुख्यालय कहाँ है?",
+      "options": ["Sriharikota", "Thiruvananthapuram", "Bengaluru", "Ahmedabad"],
+      "options_hi": ["श्रीहरिकोटा", "तिरुवनंतपुरम", "बेंगलुरु", "अहमदाबाद"],
+      "correctAnswer": 2,
+      "explanation": "ISRO is headquartered in Bengaluru. Sriharikota hosts the Satish Dhawan Space Centre launch site.",
+      "explanation_hi": "इसरो का मुख्यालय बेंगलुरु में है। श्रीहरिकोटा में सतीश धवन अंतरिक्ष केंद्र प्रक्षेपण स्थल है।"
+    },
+    {
+      "id": "q8", "topic": "Polity",
+      "question": "The words 'Socialist' and 'Secular' were added to the Preamble by:",
+      "question_hi": "प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्द किसके द्वारा जोड़े गए?",
+      "options": ["1st Amendment, 1951", "42nd Amendment, 1976", "44th Amendment, 1978", "73rd Amendment, 1992"],
+      "options_hi": ["पहला संशोधन, 1951", "42वाँ संशोधन, 1976", "44वाँ संशोधन, 1978", "73वाँ संशोधन, 1992"],
+      "correctAnswer": 1,
+      "explanation": "The 42nd Amendment, 1976 added 'Socialist', 'Secular' and 'Integrity' to the Preamble.",
+      "explanation_hi": "42वें संशोधन, 1976 ने प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े।"
+    },
+    {
+      "id": "q9", "topic": "Environment",
+      "question": "The National Green Tribunal (NGT) was established in which year?",
+      "question_hi": "राष्ट्रीय हरित अधिकरण (एनजीटी) की स्थापना किस वर्ष हुई?",
+      "options": ["2002", "2006", "2010", "2014"],
+      "options_hi": ["2002", "2006", "2010", "2014"],
+      "correctAnswer": 2,
+      "explanation": "The NGT was set up in 2010 under the National Green Tribunal Act, 2010, for speedy disposal of environmental cases.",
+      "explanation_hi": "एनजीटी की स्थापना पर्यावरण मामलों के शीघ्र निपटारे के लिए राष्ट्रीय हरित अधिकरण अधिनियम, 2010 के तहत 2010 में हुई।"
+    },
+    {
+      "id": "q10", "topic": "Polity",
+      "question": "Which Article allows a citizen to move the Supreme Court directly for enforcement of Fundamental Rights?",
+      "question_hi": "कौन-सा अनुच्छेद नागरिक को मौलिक अधिकारों के प्रवर्तन हेतु सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है?",
+      "options": ["Article 32", "Article 136", "Article 226", "Article 368"],
+      "options_hi": ["अनुच्छेद 32", "अनुच्छेद 136", "अनुच्छेद 226", "अनुच्छेद 368"],
+      "correctAnswer": 0,
+      "explanation": "Article 32, called the 'heart and soul' of the Constitution by Dr. B.R. Ambedkar, gives the right to constitutional remedies.",
+      "explanation_hi": "अनुच्छेद 32, जिसे डॉ. बी.आर. आंबेडकर ने संविधान का 'हृदय और आत्मा' कहा, संवैधानिक उपचारों का अधिकार देता है।"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-01",
+  "mocks": [
+    {
+      "id": "demo-polity-economy-01",
+      "title": "Demo mock: Polity, Economy & Environment",
+      "title_hi": "डेमो मॉक: राजव्यवस्था, अर्थव्यवस्था और पर्यावरण",
+      "category": "Static GK",
+      "category_hi": "स्थैतिक सामान्य ज्ञान",
+      "icon": "🏛️",
+      "level": "Prelims",
+      "questions": 10,
+      "durationMin": 8,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "publishedAt": "2026-12-01",
+      "active": true
+    }
+  ]
+}
