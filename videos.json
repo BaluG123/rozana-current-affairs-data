@@ -1,1 +1,25 @@
-
+{
+  "updatedAt": "2026-12-01",
+  "settings": {
+    "autoplay": false
+  },
+  "shorts": [
+    {
+      "url": "",
+      "title": "",
+      "title_hi": "",
+      "category": "Daily Short",
+      "category_hi": "दैनिक शॉर्ट",
+      "active": true
+    },
+    {
+      "url": "",
+      "title": "",
+      "title_hi": "",
+      "category": "Daily Short",
+      "category_hi": "दैनिक शॉर्ट",
+      "active": true
+    }
+  ],
+  "explainers": []
+}
