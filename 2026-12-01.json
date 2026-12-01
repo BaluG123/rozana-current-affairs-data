@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-01",
+  "editionTitle": "Rozana Daily Current Affairs — 1 December 2026",
+  "editionTitle_hi": "रोज़ाना दैनिक करेंट अफेयर्स — 1 दिसंबर 2026",
+  "articles": [
+    {
+      "id": "1",
+      "category": "Polity & Governance",
+      "category_hi": "राजव्यवस्था एवं शासन",
+      "title": "Constitution (132nd Amendment) Bill tabled to link delimitation with women's reservation",
+      "title_hi": "परिसीमन को महिला आरक्षण से जोड़ने वाला संविधान (132वाँ संशोधन) विधेयक पेश",
+      "image": "",
+      "summary": "On 30 November 2026, the Centre introduced the Constitution (132nd Amendment) Bill, 2026 in the Lok Sabha during a special session. It proposes a 50% rise in seats for the Lok Sabha and every State and UT Assembly, and would raise the Lok Sabha's maximum strength from 550 to 850.",
+      "summary_hi": "30 नवंबर 2026 को केंद्र ने विशेष सत्र के दौरान लोकसभा में संविधान (132वाँ संशोधन) विधेयक, 2026 पेश किया। इसमें लोकसभा तथा हर राज्य व केंद्रशासित प्रदेश की विधानसभा की सीटों में 50% वृद्धि और लोकसभा की अधिकतम संख्या 550 से बढ़ाकर 850 करने का प्रस्ताव है।",
+      "content": "Law Minister Arjun Ram Meghwal introduced the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026 in the Lok Sabha on 30 November, the first day of a special session of Parliament. Home Minister Amit Shah introduced the Union Territories Laws (Amendment) Second Bill, 2026. The House was adjourned soon after amid Opposition protests.\n\nAccording to PRS Legislative Research, the Bill provides a 50% increase in seats for the Lok Sabha and every State and UT Legislative Assembly in the first delimitation after it comes into force, taking the Lok Sabha from 543 to 824 seats. The maximum strength of the Lok Sabha would rise from 550 to 850, and that of a State Assembly from 500 to 650. The freeze on each state's share of Lok Sabha seats would be extended until 2051. The one-third reservation for women would begin after the first delimitation following the Bill's commencement, instead of being tied to the first census after the 2023 Act.\n\nThe Bill replaces the Constitution (131st Amendment) Bill, which failed to get the required two-thirds majority in April 2026. The April Bills were formally withdrawn on 30 November.\n\nFor exams: A Constitution Amendment Bill needs a special majority under Article 368 — a majority of the total membership of each House and two-thirds of members present and voting. The 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) provides one-third reservation for women in the Lok Sabha and State Assemblies.",
+      "content_hi": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर को संसद के विशेष सत्र के पहले दिन लोकसभा में संविधान (132वाँ संशोधन) विधेयक, 2026 और परिसीमन (द्वितीय) विधेयक, 2026 पेश किए। गृह मंत्री अमित शाह ने केंद्रशासित प्रदेश विधि (संशोधन) द्वितीय विधेयक, 2026 पेश किया। विपक्ष के विरोध के बीच सदन जल्द ही स्थगित हो गया।\n\nपीआरएस लेजिस्लेटिव रिसर्च के अनुसार, विधेयक लागू होने के बाद पहले परिसीमन में लोकसभा तथा हर राज्य व केंद्रशासित प्रदेश की विधानसभा की सीटों में 50% वृद्धि का प्रावधान करता है, जिससे लोकसभा की सीटें 543 से 824 हो जाएँगी। लोकसभा की अधिकतम संख्या 550 से बढ़कर 850 और राज्य विधानसभा की 500 से बढ़कर 650 होगी। लोकसभा में हर राज्य के हिस्से पर लगी रोक 2051 तक बढ़ाई जाएगी। महिलाओं के लिए एक-तिहाई आरक्षण 2023 अधिनियम के बाद की पहली जनगणना के बजाय विधेयक लागू होने के बाद पहले परिसीमन से शुरू होगा।\n\nयह विधेयक संविधान (131वाँ संशोधन) विधेयक की जगह लाया गया है, जो अप्रैल 2026 में आवश्यक दो-तिहाई बहुमत नहीं पा सका था। अप्रैल वाले विधेयक 30 नवंबर को औपचारिक रूप से वापस ले लिए गए।\n\nपरीक्षा के लिए: संविधान संशोधन विधेयक को अनुच्छेद 368 के तहत विशेष बहुमत चाहिए — हर सदन की कुल सदस्यता का बहुमत और उपस्थित व मतदान करने वाले सदस्यों का दो-तिहाई। 106वाँ संविधान संशोधन अधिनियम, 2023 (नारी शक्ति वंदन अधिनियम) लोकसभा और राज्य विधानसभाओं में महिलाओं को एक-तिहाई आरक्षण देता है।",
+      "question": "The Constitution (132nd Amendment) Bill, 2026 proposes to raise the maximum strength of the Lok Sabha to:",
+      "question_hi": "संविधान (132वाँ संशोधन) विधेयक, 2026 लोकसभा की अधिकतम सदस्य संख्या बढ़ाकर कितनी करने का प्रस्ताव करता है?",
+      "options": [
+        "750",
+        "800",
+        "824",
+        "850"
+      ],
+      "options_hi": [
+        "750",
+        "800",
+        "824",
+        "850"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The maximum strength rises from 550 to 850. The 50% increase itself would take the actual number of seats from 543 to 824.",
+      "explanation_hi": "अधिकतम संख्या 550 से बढ़कर 850 होगी। 50% वृद्धि से वास्तविक सीटें 543 से 824 होंगी।",
+      "source": "Lok Sabha · PRS Legislative Research",
+      "readTime": "4 min read",
+      "exam": "UPSC · SSC · State PSC — Polity"
+    },
+    {
+      "id": "2",
+      "category": "Economy",
+      "category_hi": "अर्थव्यवस्था",
+      "title": "India's GDP grows 7.9% in July–September quarter of 2026-27",
+      "title_hi": "2026-27 की जुलाई–सितंबर तिमाही में भारत की जीडीपी 7.9% बढ़ी",
+      "image": "",
+      "summary": "Data released by the National Statistics Office on 30 November shows real GDP grew 7.9% in Q2 (July–September) of FY 2026-27. Growth was led by the secondary and tertiary sectors.",
+      "summary_hi": "राष्ट्रीय सांख्यिकी कार्यालय द्वारा 30 नवंबर को जारी आँकड़ों के अनुसार वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई–सितंबर) में वास्तविक जीडीपी 7.9% बढ़ी। वृद्धि द्वितीयक और तृतीयक क्षेत्रों के दम पर रही।",
+      "content": "The Ministry of Statistics and Programme Implementation (MoSPI) estimated real GDP for Q2 of 2026-27 at ₹81.39 lakh crore, compared with ₹75.41 lakh crore a year earlier — a growth of 7.9%. Nominal GDP grew 12.5% to ₹89.84 lakh crore. Growth in the previous quarter (April–June 2026) was 7.8%.\n\nThe secondary sector grew 9.6% at constant prices. The tertiary (services) sector also grew strongly. The data was released ahead of the RBI's monetary policy decision due on 4 December.\n\nFor exams: Real GDP is measured at constant prices (removing the effect of inflation), while nominal GDP is at current prices. The new GDP series uses 2022-23 as its base year. Quarterly GDP estimates are released by the National Statistics Office (NSO) under MoSPI.",
+      "content_hi": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) ने 2026-27 की दूसरी तिमाही में वास्तविक जीडीपी ₹81.39 लाख करोड़ आँकी, जो एक वर्ष पहले ₹75.41 लाख करोड़ थी — यानी 7.9% वृद्धि। सांकेतिक (नॉमिनल) जीडीपी 12.5% बढ़कर ₹89.84 लाख करोड़ रही। पिछली तिमाही (अप्रैल–जून 2026) में वृद्धि 7.8% थी।\n\nस्थिर कीमतों पर द्वितीयक क्षेत्र 9.6% बढ़ा। तृतीयक (सेवा) क्षेत्र में भी मज़बूत वृद्धि हुई। ये आँकड़े 4 दिसंबर को आने वाले आरबीआई के मौद्रिक नीति निर्णय से पहले जारी हुए।\n\nपरीक्षा के लिए: वास्तविक जीडीपी स्थिर कीमतों (महँगाई का असर हटाकर) पर मापी जाती है, जबकि सांकेतिक जीडीपी चालू कीमतों पर। नई जीडीपी शृंखला का आधार वर्ष 2022-23 है। तिमाही जीडीपी अनुमान MoSPI के तहत राष्ट्रीय सांख्यिकी कार्यालय (NSO) जारी करता है।",
+      "question": "What was India's real GDP growth in Q2 (July–September) of FY 2026-27?",
+      "question_hi": "वित्त वर्ष 2026-27 की दूसरी तिमाही (जुलाई–सितंबर) में भारत की वास्तविक जीडीपी वृद्धि कितनी रही?",
+      "options": [
+        "7.3%",
+        "7.6%",
+        "7.8%",
+        "7.9%"
+      ],
+      "options_hi": [
+        "7.3%",
+        "7.6%",
+        "7.8%",
+        "7.9%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Real GDP grew 7.9% in Q2 FY 2026-27. The 7.8% figure was the growth in Q1 (April–June 2026).",
+      "explanation_hi": "दूसरी तिमाही में वास्तविक जीडीपी 7.9% बढ़ी। 7.8% पहली तिमाही (अप्रैल–जून 2026) की वृद्धि थी।",
+      "source": "Ministry of Statistics & Programme Implementation (NSO)",
+      "readTime": "3 min read",
+      "exam": "UPSC · Banking · SSC — Economy"
+    },
+    {
+      "id": "3",
+      "category": "Banking & Finance",
+      "category_hi": "बैंकिंग एवं वित्त",
+      "title": "RBI cuts daily minimum CRR maintenance to 90% from 1 December",
+      "title_hi": "आरबीआई ने 1 दिसंबर से दैनिक न्यूनतम सीआरआर रखरखाव घटाकर 90% किया",
+      "image": "",
+      "summary": "The Reserve Bank of India has reduced the minimum share of the required Cash Reserve Ratio that banks must keep on each day from 99% to 90%, effective from the fortnight beginning 1 December 2026.",
+      "summary_hi": "भारतीय रिज़र्व बैंक ने वह न्यूनतम हिस्सा 99% से घटाकर 90% कर दिया है, जो बैंकों को आवश्यक नकद आरक्षित अनुपात (सीआरआर) का हर दिन रखना होता है। यह 1 दिसंबर 2026 से शुरू होने वाले पखवाड़े से लागू है।",
+      "content": "In a circular dated 27 November 2026, the RBI said that, based on an assessment of the macroeconomic situation and liquidity conditions, the minimum daily maintenance of CRR would be lowered from 99% of the requirement to 90%. This reverses a change made in October, when the RBI had raised the daily minimum from 90% to 99% (effective 16 October) to absorb surplus liquidity.\n\nThe CRR rate itself is unchanged; banks must still maintain the full required CRR on average over the fortnight.\n\nFor exams: CRR is the share of a bank's net demand and time liabilities (NDTL) that must be kept as cash balance with the RBI. It is maintained under Section 42(1) of the RBI Act, 1934. Banks earn no interest on CRR balances. Lowering the daily minimum gives banks more day-to-day flexibility to manage cash.",
+      "content_hi": "27 नवंबर 2026 के परिपत्र में आरबीआई ने कहा कि वृहद आर्थिक स्थिति और तरलता के आकलन के आधार पर सीआरआर का न्यूनतम दैनिक रखरखाव आवश्यकता के 99% से घटाकर 90% किया जाएगा। इससे अक्टूबर का वह बदलाव पलट गया, जब आरबीआई ने अतिरिक्त तरलता सोखने के लिए दैनिक न्यूनतम 90% से बढ़ाकर 99% (16 अक्टूबर से) किया था।\n\nसीआरआर दर में कोई बदलाव नहीं है; बैंकों को पखवाड़े के औसत में पूरा आवश्यक सीआरआर रखना ही होगा।\n\nपरीक्षा के लिए: सीआरआर बैंक की शुद्ध माँग और सावधि देयताओं (NDTL) का वह हिस्सा है जो आरबीआई के पास नकद शेष के रूप में रखना होता है। इसे आरबीआई अधिनियम, 1934 की धारा 42(1) के तहत रखा जाता है। सीआरआर शेष पर बैंकों को कोई ब्याज नहीं मिलता।",
+      "question": "From the fortnight beginning 1 December 2026, banks must maintain at least what share of the required CRR on each day?",
+      "question_hi": "1 दिसंबर 2026 से शुरू होने वाले पखवाड़े से बैंकों को हर दिन आवश्यक सीआरआर का कम से कम कितना हिस्सा रखना होगा?",
+      "options": [
+        "80%",
+        "90%",
+        "95%",
+        "99%"
+      ],
+      "options_hi": [
+        "80%",
+        "90%",
+        "95%",
+        "99%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The RBI cut the daily minimum from 99% to 90% of the required CRR. The CRR rate itself did not change.",
+      "explanation_hi": "आरबीआई ने दैनिक न्यूनतम आवश्यक सीआरआर के 99% से घटाकर 90% किया। सीआरआर दर नहीं बदली।",
+      "source": "Reserve Bank of India",
+      "readTime": "3 min read",
+      "exam": "Banking (IBPS, SBI, RBI) · UPSC"
+    },
+    {
+      "id": "4",
+      "category": "Science & Technology",
+      "category_hi": "विज्ञान एवं प्रौद्योगिकी",
+      "title": "RAPP-8 at Rawatbhata attains first criticality",
+      "title_hi": "रावतभाटा स्थित RAPP-8 ने पहली क्रांतिकता हासिल की",
+      "image": "",
+      "summary": "Unit 8 of the Rajasthan Atomic Power Project at Rawatbhata reached first criticality on 30 November 2026. It is the fourth reactor in India's series of sixteen indigenous 700 MWe pressurised heavy water reactors.",
+      "summary_hi": "रावतभाटा स्थित राजस्थान परमाणु ऊर्जा परियोजना की इकाई 8 ने 30 नवंबर 2026 को पहली क्रांतिकता हासिल की। यह 700 मेगावाट के सोलह स्वदेशी दाबित भारी जल रिएक्टरों की शृंखला का चौथा रिएक्टर है।",
+      "content": "Prime Minister Narendra Modi announced that RAPP-8 had attained first criticality and congratulated the scientists and engineers of the Department of Atomic Energy (DAE) and NPCIL. He said the milestone takes India a step closer to its goal of 100 GW of nuclear power capacity by 2047.\n\nFirst criticality is the point at which a reactor sustains a controlled nuclear fission chain reaction for the first time. It is followed by tests, gradual power increase, grid connection and then commercial operation. Initial fuel loading at RAPP-8 had begun in September 2026. Its twin unit, RAPP-7, reached first criticality in September 2024.\n\nFor exams: The 700 MWe PHWR series began with Kakrapar units 3 and 4 in Gujarat, followed by RAPP-7 and RAPP-8. PHWRs use natural uranium as fuel and heavy water as moderator and coolant. Rawatbhata lies on the Chambal river in Rajasthan.",
+      "content_hi": "प्रधानमंत्री नरेंद्र मोदी ने घोषणा की कि RAPP-8 ने पहली क्रांतिकता हासिल कर ली है और परमाणु ऊर्जा विभाग (DAE) तथा NPCIL के वैज्ञानिकों व इंजीनियरों को बधाई दी। उन्होंने कहा कि यह उपलब्धि भारत को 2047 तक 100 गीगावाट परमाणु ऊर्जा क्षमता के लक्ष्य के और करीब ले जाती है।\n\nपहली क्रांतिकता वह स्थिति है जब रिएक्टर पहली बार नियंत्रित नाभिकीय विखंडन शृंखला अभिक्रिया को स्वयं बनाए रखता है। इसके बाद परीक्षण, धीरे-धीरे क्षमता वृद्धि, ग्रिड से जुड़ाव और फिर वाणिज्यिक संचालन होता है। RAPP-8 में प्रारंभिक ईंधन भराई सितंबर 2026 में शुरू हुई थी। इसकी जुड़वाँ इकाई RAPP-7 ने सितंबर 2024 में पहली क्रांतिकता हासिल की थी।\n\nपरीक्षा के लिए: 700 मेगावाट PHWR शृंखला गुजरात के काकरापार की इकाई 3 और 4 से शुरू हुई, जिसके बाद RAPP-7 और RAPP-8 आए। PHWR में ईंधन के रूप में प्राकृतिक यूरेनियम और मंदक व शीतलक के रूप में भारी जल का उपयोग होता है। रावतभाटा राजस्थान में चंबल नदी पर स्थित है।",
+      "question": "RAPP-8, which attained first criticality on 30 November 2026, is located at:",
+      "question_hi": "30 नवंबर 2026 को पहली क्रांतिकता हासिल करने वाला RAPP-8 कहाँ स्थित है?",
+      "options": [
+        "Kakrapar, Gujarat",
+        "Rawatbhata, Rajasthan",
+        "Kudankulam, Tamil Nadu",
+        "Tarapur, Maharashtra"
+      ],
+      "options_hi": [
+        "काकरापार, गुजरात",
+        "रावतभाटा, राजस्थान",
+        "कुडनकुलम, तमिलनाडु",
+        "तारापुर, महाराष्ट्र"
+      ],
+      "correctAnswer": 1,
+      "explanation": "RAPP stands for Rajasthan Atomic Power Project, located at Rawatbhata in Rajasthan.",
+      "explanation_hi": "RAPP का अर्थ राजस्थान परमाणु ऊर्जा परियोजना है, जो राजस्थान के रावतभाटा में स्थित है।",
+      "source": "Prime Minister's Office · NPCIL",
+      "readTime": "3 min read",
+      "exam": "UPSC · SSC · Railways — Science & Tech"
+    },
+    {
+      "id": "5",
+      "category": "International Relations",
+      "category_hi": "अंतरराष्ट्रीय संबंध",
+      "title": "India hosts Kimberley Process Plenary in New Delhi as 2026 Chair",
+      "title_hi": "2026 के अध्यक्ष के रूप में भारत ने नई दिल्ली में किम्बरली प्रक्रिया पूर्ण अधिवेशन की मेज़बानी की",
+      "image": "",
+      "summary": "The Kimberley Process Plenary is being held in New Delhi from 30 November to 4 December 2026 under India's Chairship. India is chairing the Kimberley Process, which aims to stop conflict diamonds from entering legitimate trade, for the third time.",
+      "summary_hi": "किम्बरली प्रक्रिया का पूर्ण अधिवेशन भारत की अध्यक्षता में 30 नवंबर से 4 दिसंबर 2026 तक नई दिल्ली में हो रहा है। भारत तीसरी बार किम्बरली प्रक्रिया की अध्यक्षता कर रहा है, जिसका उद्देश्य संघर्ष हीरों को वैध व्यापार में आने से रोकना है।",
+      "content": "India assumed the Chairship of the Kimberley Process (KP) on 1 January 2026, succeeding the United Arab Emirates. Earlier this year, India hosted the KP Intersessional Meeting in Mumbai in May. The Plenary in New Delhi is the main annual decision-making meeting of the KP. India's priorities as Chair include responsible sourcing of rough diamonds and stronger compliance, under a '3Cs' theme of Credibility, Compliance and Consumer Confidence. Ghana is the Vice Chair and is positioned to chair the process in 2027.\n\nFor exams: The Kimberley Process Certification Scheme (KPCS) was launched in 2003, following a UN General Assembly resolution, to prevent 'conflict diamonds' — rough diamonds used by rebel movements to finance wars against legitimate governments — from entering the market. Its secretariat support is based in Gaborone, Botswana. India is a founding member and one of the world's largest diamond cutting and polishing hubs.",
+      "content_hi": "भारत ने 1 जनवरी 2026 को संयुक्त अरब अमीरात के बाद किम्बरली प्रक्रिया (KP) की अध्यक्षता संभाली। इस वर्ष मई में भारत ने मुंबई में KP अंतरसत्रीय बैठक की मेज़बानी की थी। नई दिल्ली का पूर्ण अधिवेशन KP की मुख्य वार्षिक निर्णय-बैठक है। अध्यक्ष के रूप में भारत की प्राथमिकताओं में कच्चे हीरों की ज़िम्मेदार सोर्सिंग और बेहतर अनुपालन शामिल हैं, जिसका विषय '3C' — विश्वसनीयता, अनुपालन और उपभोक्ता विश्वास — है। घाना उपाध्यक्ष है और 2027 में अध्यक्षता संभाल सकता है।\n\nपरीक्षा के लिए: किम्बरली प्रक्रिया प्रमाणन योजना (KPCS) 2003 में संयुक्त राष्ट्र महासभा के प्रस्ताव के बाद 'संघर्ष हीरों' — विद्रोही समूहों द्वारा वैध सरकारों के विरुद्ध युद्ध के वित्तपोषण में प्रयुक्त कच्चे हीरे — को बाज़ार में आने से रोकने के लिए शुरू की गई। इसका सचिवालय सहयोग गैबोरोन, बोत्सवाना में है। भारत इसका संस्थापक सदस्य है और हीरा कटाई व पॉलिशिंग का दुनिया के सबसे बड़े केंद्रों में से एक है।",
+      "question": "The Kimberley Process is associated with regulating the trade in:",
+      "question_hi": "किम्बरली प्रक्रिया किसके व्यापार के नियमन से जुड़ी है?",
+      "options": [
+        "Rough diamonds",
+        "Gold bullion",
+        "Rare earth minerals",
+        "Tropical timber"
+      ],
+      "options_hi": [
+        "कच्चे हीरे",
+        "सोने की सिल्लियाँ",
+        "दुर्लभ मृदा खनिज",
+        "उष्णकटिबंधीय लकड़ी"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Kimberley Process Certification Scheme certifies shipments of rough diamonds to keep conflict diamonds out of legitimate trade.",
+      "explanation_hi": "किम्बरली प्रक्रिया प्रमाणन योजना कच्चे हीरों की खेप को प्रमाणित करती है ताकि संघर्ष हीरे वैध व्यापार में न आएँ।",
+      "source": "Ministry of Commerce & Industry",
+      "readTime": "3 min read",
+      "exam": "UPSC · State PSC — International Relations"
+    },
+    {
+      "id": "6",
+      "category": "International Relations",
+      "category_hi": "अंतरराष्ट्रीय संबंध",
+      "title": "India re-elected to ITU Council for 2027–2030",
+      "title_hi": "भारत 2027–2030 के लिए आईटीयू परिषद में फिर से निर्वाचित",
+      "image": "",
+      "summary": "India has been re-elected to the Council of the International Telecommunication Union (ITU) for the 2027–2030 term, securing 151 votes at the ITU Plenipotentiary Conference (PP-26) in Doha, Qatar, which concluded on 27 November.",
+      "summary_hi": "भारत को 2027–2030 के कार्यकाल के लिए अंतरराष्ट्रीय दूरसंचार संघ (आईटीयू) परिषद में फिर से चुना गया है। दोहा, कतर में 27 नवंबर को संपन्न आईटीयू पूर्णाधिकारी सम्मेलन (PP-26) में भारत को 151 मत मिले।",
+      "content": "The election for the 48-member ITU Council was held on 16 November 2026 during PP-26, held in Doha from 9 to 27 November. India was elected from Region E (Asia and Australasia), along with countries including Australia, China, Indonesia, Japan, Malaysia, Qatar and Thailand. The conference also re-elected Doreen Bogdan-Martin as ITU Secretary-General. India has been a member of the ITU Council since 1952.\n\nFor exams: The ITU is the United Nations specialised agency for information and communication technologies, headquartered in Geneva, Switzerland. Founded in 1865, it is one of the oldest international organisations. The Plenipotentiary Conference, held every four years, is its highest decision-making body; the Council governs the ITU between conferences.",
+      "content_hi": "48 सदस्यीय आईटीयू परिषद का चुनाव 16 नवंबर 2026 को PP-26 के दौरान हुआ, जो 9 से 27 नवंबर तक दोहा में आयोजित हुआ। भारत क्षेत्र E (एशिया और ऑस्ट्रेलेशिया) से चुना गया, जिसमें ऑस्ट्रेलिया, चीन, इंडोनेशिया, जापान, मलेशिया, कतर और थाईलैंड जैसे देश भी शामिल हैं। सम्मेलन ने डोरीन बोगडान-मार्टिन को फिर से आईटीयू महासचिव चुना। भारत 1952 से आईटीयू परिषद का सदस्य है।\n\nपरीक्षा के लिए: आईटीयू सूचना और संचार प्रौद्योगिकी के लिए संयुक्त राष्ट्र की विशेष एजेंसी है, जिसका मुख्यालय जिनेवा, स्विट्ज़रलैंड में है। 1865 में स्थापित यह सबसे पुराने अंतरराष्ट्रीय संगठनों में से एक है। हर चार साल में होने वाला पूर्णाधिकारी सम्मेलन इसका सर्वोच्च निर्णयकारी निकाय है; सम्मेलनों के बीच परिषद आईटीयू का संचालन करती है।",
+      "question": "Where is the headquarters of the International Telecommunication Union (ITU)?",
+      "question_hi": "अंतरराष्ट्रीय दूरसंचार संघ (आईटीयू) का मुख्यालय कहाँ है?",
+      "options": [
+        "New York",
+        "Paris",
+        "Geneva",
+        "Vienna"
+      ],
+      "options_hi": [
+        "न्यूयॉर्क",
+        "पेरिस",
+        "जिनेवा",
+        "वियना"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ITU, the UN agency for ICTs founded in 1865, is headquartered in Geneva, Switzerland.",
+      "explanation_hi": "1865 में स्थापित आईसीटी के लिए संयुक्त राष्ट्र की एजेंसी आईटीयू का मुख्यालय जिनेवा, स्विट्ज़रलैंड में है।",
+      "source": "International Telecommunication Union (ITU)",
+      "readTime": "3 min read",
+      "exam": "SSC · Banking · UPSC — International Organisations"
+    },
+    {
+      "id": "7",
+      "category": "Defence",
+      "category_hi": "रक्षा",
+      "title": "Rajnath Singh opens 42nd DRDO Directors' Conference",
+      "title_hi": "राजनाथ सिंह ने 42वें डीआरडीओ निदेशक सम्मेलन का उद्घाटन किया",
+      "image": "",
+      "summary": "Defence Minister Rajnath Singh addressed the two-day 42nd DRDO Directors' Conference in New Delhi on 30 November 2026, urging faster research in AI, quantum technologies, hypersonics and directed energy weapons.",
+      "summary_hi": "रक्षा मंत्री राजनाथ सिंह ने 30 नवंबर 2026 को नई दिल्ली में दो दिवसीय 42वें डीआरडीओ निदेशक सम्मेलन को संबोधित किया और एआई, क्वांटम प्रौद्योगिकी, हाइपरसोनिक्स तथा निर्देशित ऊर्जा हथियारों में तेज़ अनुसंधान पर ज़ोर दिया।",
+      "content": "The conference is themed 'Defending Frontiers 2047: Technology, Innovation and Capability for Future'. Speaking to DRDO directors, the Chief of Defence Staff, the Service Chiefs and senior Defence Ministry officials, Rajnath Singh said that technological superiority and adaptability define modern military strength. He asked DRDO to speed up research and development in artificial intelligence, quantum technologies, hypersonics and directed energy weapons in support of Aatmanirbhar Bharat.\n\nFor exams: The Defence Research and Development Organisation (DRDO) was formed in 1958 and works under the Department of Defence Research and Development, Ministry of Defence. Its headquarters is in New Delhi. Hypersonic speeds are those above Mach 5 (five times the speed of sound).",
+      "content_hi": "सम्मेलन का विषय 'डिफेंडिंग फ्रंटियर्स 2047: भविष्य के लिए प्रौद्योगिकी, नवाचार और क्षमता' है। डीआरडीओ निदेशकों, चीफ ऑफ डिफेंस स्टाफ, सेना प्रमुखों और रक्षा मंत्रालय के वरिष्ठ अधिकारियों को संबोधित करते हुए राजनाथ सिंह ने कहा कि तकनीकी श्रेष्ठता और अनुकूलन क्षमता आधुनिक सैन्य शक्ति की पहचान है। उन्होंने आत्मनिर्भर भारत के लिए डीआरडीओ से कृत्रिम बुद्धिमत्ता, क्वांटम प्रौद्योगिकी, हाइपरसोनिक्स और निर्देशित ऊर्जा हथियारों में अनुसंधान व विकास तेज़ करने को कहा।\n\nपरीक्षा के लिए: रक्षा अनुसंधान एवं विकास संगठन (DRDO) की स्थापना 1958 में हुई और यह रक्षा मंत्रालय के रक्षा अनुसंधान एवं विकास विभाग के अंतर्गत काम करता है। इसका मुख्यालय नई दिल्ली में है। हाइपरसोनिक गति मैक 5 (ध्वनि की गति से पाँच गुना) से अधिक होती है।",
+      "question": "Hypersonic speed refers to speeds greater than:",
+      "question_hi": "हाइपरसोनिक गति किससे अधिक गति को कहते हैं?",
+      "options": [
+        "Mach 1",
+        "Mach 2",
+        "Mach 3",
+        "Mach 5"
+      ],
+      "options_hi": [
+        "मैक 1",
+        "मैक 2",
+        "मैक 3",
+        "मैक 5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Speeds above Mach 5 — five times the speed of sound — are called hypersonic. Above Mach 1 is supersonic.",
+      "explanation_hi": "मैक 5 — ध्वनि की गति से पाँच गुना — से अधिक गति हाइपरसोनिक कहलाती है। मैक 1 से अधिक सुपरसोनिक है।",
+      "source": "PIB · Ministry of Defence",
+      "readTime": "2 min read",
+      "exam": "CDS · NDA · AFCAT · UPSC — Defence"
+    },
+    {
+      "id": "8",
+      "category": "Health",
+      "category_hi": "स्वास्थ्य",
+      "title": "World AIDS Day 2026 puts the focus on access",
+      "title_hi": "विश्व एड्स दिवस 2026 का केंद्र: सबकी पहुँच",
+      "image": "",
+      "summary": "World AIDS Day is observed on 1 December every year. UNAIDS has made access the theme for 2026 — access to HIV services, rights, resources and political leadership — saying the world cannot end AIDS without it.",
+      "summary_hi": "विश्व एड्स दिवस हर वर्ष 1 दिसंबर को मनाया जाता है। UNAIDS ने 2026 के लिए 'पहुँच' को विषय बनाया है — एचआईवी सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व तक पहुँच — और कहा है कि इसके बिना एड्स का अंत नहीं हो सकता।",
+      "content": "UNAIDS says that ending AIDS as a public health threat by 2030 remains possible, but only if access to prevention, testing and treatment becomes real for everyone. It has called on countries to turn the commitments of the 2026 Political Declaration on HIV into budgets, laws and services. In India, the national observance is organised by the National AIDS Control Organisation (NACO) under the Ministry of Health and Family Welfare.\n\nFor exams: World AIDS Day was first observed in 1988. The red ribbon is the global symbol of HIV awareness. The UNAIDS '95-95-95' targets aim for 95% of people living with HIV to know their status, 95% of them to be on treatment, and 95% of those on treatment to have a suppressed viral load. India's National AIDS Control Programme began in 1992.",
+      "content_hi": "UNAIDS का कहना है कि 2030 तक एड्स को सार्वजनिक स्वास्थ्य खतरे के रूप में समाप्त करना अब भी संभव है, लेकिन तभी जब रोकथाम, जाँच और उपचार तक सबकी वास्तविक पहुँच हो। इसने देशों से एचआईवी पर 2026 की राजनीतिक घोषणा की प्रतिबद्धताओं को बजट, कानूनों और सेवाओं में बदलने का आह्वान किया है। भारत में राष्ट्रीय आयोजन स्वास्थ्य एवं परिवार कल्याण मंत्रालय के अंतर्गत राष्ट्रीय एड्स नियंत्रण संगठन (NACO) करता है।\n\nपरीक्षा के लिए: विश्व एड्स दिवस पहली बार 1988 में मनाया गया। लाल रिबन एचआईवी जागरूकता का वैश्विक प्रतीक है। UNAIDS के '95-95-95' लक्ष्य हैं: एचआईवी के साथ जी रहे 95% लोगों को अपनी स्थिति पता हो, उनमें से 95% उपचार पर हों, और उपचार पाने वालों में 95% का वायरल लोड दबा हुआ हो। भारत का राष्ट्रीय एड्स नियंत्रण कार्यक्रम 1992 में शुरू हुआ।",
+      "question": "In which year was World AIDS Day first observed?",
+      "question_hi": "विश्व एड्स दिवस पहली बार किस वर्ष मनाया गया?",
+      "options": [
+        "1981",
+        "1988",
+        "1994",
+        "2001"
+      ],
+      "options_hi": [
+        "1981",
+        "1988",
+        "1994",
+        "2001"
+      ],
+      "correctAnswer": 1,
+      "explanation": "World AIDS Day was first observed on 1 December 1988 and has been marked every year since.",
+      "explanation_hi": "विश्व एड्स दिवस पहली बार 1 दिसंबर 1988 को मनाया गया और तब से हर वर्ष मनाया जाता है।",
+      "source": "UNAIDS · NACO",
+      "readTime": "2 min read",
+      "exam": "SSC · Railways · State PSC — Important Days"
+    },
+    {
+      "id": "9",
+      "category": "Important Days",
+      "category_hi": "महत्वपूर्ण दिवस",
+      "title": "1 December: Nagaland Statehood Day and BSF Raising Day",
+      "title_hi": "1 दिसंबर: नागालैंड राज्य स्थापना दिवस और बीएसएफ स्थापना दिवस",
+      "image": "",
+      "summary": "Nagaland became India's 16th state on 1 December 1963, with Kohima as its capital. The Border Security Force (BSF) was raised on 1 December 1965, and the day is observed as BSF Raising Day.",
+      "summary_hi": "नागालैंड 1 दिसंबर 1963 को कोहिमा राजधानी के साथ भारत का 16वाँ राज्य बना। सीमा सुरक्षा बल (बीएसएफ) की स्थापना 1 दिसंबर 1965 को हुई थी और यह दिन बीएसएफ स्थापना दिवस के रूप में मनाया जाता है।",
+      "content": "Nagaland was created as a state under the State of Nagaland Act, 1962, and was formally inaugurated on 1 December 1963. Article 371A of the Constitution gives Nagaland special provisions that protect Naga customary law, religious and social practices, and ownership of land and its resources. The state is known for the Hornbill Festival, held every year from 1 to 10 December.\n\nThe Border Security Force was raised on 1 December 1965, after the 1965 India–Pakistan war, to guard India's land borders. Its first Director-General was K. F. Rustamji. The BSF is a Central Armed Police Force under the Ministry of Home Affairs and guards India's borders with Pakistan and Bangladesh.",
+      "content_hi": "नागालैंड का गठन नागालैंड राज्य अधिनियम, 1962 के तहत हुआ और 1 दिसंबर 1963 को इसका औपचारिक उद्घाटन हुआ। संविधान का अनुच्छेद 371क नागालैंड को विशेष प्रावधान देता है, जो नागा प्रथागत कानून, धार्मिक व सामाजिक परंपराओं तथा भूमि और उसके संसाधनों के स्वामित्व की रक्षा करते हैं। राज्य हर वर्ष 1 से 10 दिसंबर तक होने वाले हॉर्नबिल महोत्सव के लिए प्रसिद्ध है।\n\nसीमा सुरक्षा बल की स्थापना 1965 के भारत–पाकिस्तान युद्ध के बाद देश की स्थलीय सीमाओं की रक्षा के लिए 1 दिसंबर 1965 को हुई। इसके पहले महानिदेशक के. एफ. रुस्तमजी थे। बीएसएफ गृह मंत्रालय के अंतर्गत एक केंद्रीय सशस्त्र पुलिस बल है और पाकिस्तान व बांग्लादेश से लगी सीमाओं की रक्षा करता है।",
+      "question": "Which Article of the Constitution contains special provisions for Nagaland?",
+      "question_hi": "संविधान का कौन-सा अनुच्छेद नागालैंड के लिए विशेष प्रावधान रखता है?",
+      "options": [
+        "Article 370",
+        "Article 371A",
+        "Article 371F",
+        "Article 371G"
+      ],
+      "options_hi": [
+        "अनुच्छेद 370",
+        "अनुच्छेद 371क",
+        "अनुच्छेद 371च",
+        "अनुच्छेद 371छ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Article 371A covers Nagaland. Article 371F covers Sikkim and Article 371G covers Mizoram.",
+      "explanation_hi": "अनुच्छेद 371क नागालैंड से संबंधित है। अनुच्छेद 371च सिक्किम और 371छ मिज़ोरम से संबंधित है।",
+      "source": "Government of Nagaland · Border Security Force",
+      "readTime": "2 min read",
+      "exam": "SSC · State PSC · CAPF — Static GK"
+    }
+  ]
+}
