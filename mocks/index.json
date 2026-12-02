@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "mocks": [
+    {
+      "id": "ca-2026-12-02",
+      "title": "Daily Current Affairs Mock — 2 December 2026",
+      "title_hi": "दैनिक करेंट अफेयर्स मॉक — 2 दिसंबर 2026",
+      "category": "Current Affairs",
+      "category_hi": "करेंट अफेयर्स",
+      "icon": "⚡",
+      "level": "Prelims",
+      "questions": 10,
+      "durationMin": 8,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "publishedAt": "2026-12-02",
+      "active": true
+    },
+    {
+      "id": "ca-2026-12-01",
+      "title": "Daily Current Affairs Mock — 1 December 2026",
+      "title_hi": "दैनिक करेंट अफेयर्स मॉक — 1 दिसंबर 2026",
+      "category": "Current Affairs",
+      "category_hi": "करेंट अफेयर्स",
+      "icon": "⚡",
+      "level": "Prelims",
+      "questions": 10,
+      "durationMin": 8,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "publishedAt": "2026-12-01",
+      "active": true
+    },
     {
       "id": "demo-polity-economy-01",
       "title": "Demo mock: Polity, Economy & Environment",
@@ -13,7 +43,7 @@
       "durationMin": 8,
       "marksPerQuestion": 2,
       "negativeMarks": 0.66,
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-11-30",
       "active": true
     }
   ]
