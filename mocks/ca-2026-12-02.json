@@ -1,0 +1,228 @@
+{
+  "id": "ca-2026-12-02",
+  "version": 1,
+  "title": "Daily Current Affairs Mock — 2 December 2026",
+  "title_hi": "दैनिक करेंट अफेयर्स मॉक — 2 दिसंबर 2026",
+  "category": "Current Affairs",
+  "category_hi": "करेंट अफेयर्स",
+  "icon": "⚡",
+  "level": "Prelims",
+  "durationMin": 8,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.66,
+  "publishedAt": "2026-12-02",
+  "instructions": "Based on the 2 December 2026 briefing. Each correct answer gives 2 marks; each wrong answer deducts 0.66 marks. Unanswered questions carry no penalty.",
+  "instructions_hi": "2 दिसंबर 2026 की ब्रीफ़िंग पर आधारित। प्रत्येक सही उत्तर पर 2 अंक मिलेंगे; प्रत्येक गलत उत्तर पर 0.66 अंक कटेंगे। छोड़े गए प्रश्नों पर कोई दंड नहीं है।",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Polity",
+      "question": "Under the Constitution (132nd Amendment) Bill, 2026, the maximum strength of a State Legislative Assembly is raised from 500 to:",
+      "question_hi": "संविधान (132वाँ संशोधन) विधेयक, 2026 के तहत राज्य विधानसभा की अधिकतम सदस्य संख्या 500 से बढ़ाकर कितनी की गई है?",
+      "options": [
+        "550",
+        "650",
+        "750",
+        "850"
+      ],
+      "options_hi": [
+        "550",
+        "650",
+        "750",
+        "850"
+      ],
+      "correctAnswer": 1,
+      "explanation": "State Assemblies can have up to 650 members under the Bill. 850 is the new maximum for the Lok Sabha.",
+      "explanation_hi": "विधेयक के तहत राज्य विधानसभा में अधिकतम 650 सदस्य हो सकते हैं। 850 लोकसभा की नई अधिकतम सीमा है।"
+    },
+    {
+      "id": "q2",
+      "topic": "Polity",
+      "question": "Who will head the Delimitation Commission under the Delimitation (Second) Bill, 2026?",
+      "question_hi": "परिसीमन (द्वितीय) विधेयक, 2026 के तहत परिसीमन आयोग की अध्यक्षता कौन करेगा?",
+      "options": [
+        "The Chief Election Commissioner",
+        "The Speaker of the Lok Sabha",
+        "The Union Law Minister",
+        "A serving or retired Supreme Court judge"
+      ],
+      "options_hi": [
+        "मुख्य निर्वाचन आयुक्त",
+        "लोकसभा अध्यक्ष",
+        "केंद्रीय विधि मंत्री",
+        "सर्वोच्च न्यायालय के वर्तमान या सेवानिवृत्त न्यायाधीश"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Commission is chaired by a serving or retired Supreme Court judge. The CEC (or a nominated Election Commissioner) and the State Election Commissioner are members.",
+      "explanation_hi": "आयोग की अध्यक्षता सर्वोच्च न्यायालय के वर्तमान या सेवानिवृत्त न्यायाधीश करेंगे। मुख्य निर्वाचन आयुक्त (या नामित निर्वाचन आयुक्त) और राज्य निर्वाचन आयुक्त सदस्य होंगे।"
+    },
+    {
+      "id": "q3",
+      "topic": "Economy",
+      "question": "By how much did GST revenue from imports grow in November 2026 compared with November 2025?",
+      "question_hi": "नवंबर 2025 की तुलना में नवंबर 2026 में आयात से जीएसटी राजस्व कितना बढ़ा?",
+      "options": [
+        "40.7%",
+        "22.2%",
+        "27.2%",
+        "16.8%"
+      ],
+      "options_hi": [
+        "40.7%",
+        "22.2%",
+        "27.2%",
+        "16.8%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Import GST grew 40.7% to ₹64,697 crore. 22.2% was domestic growth, 27.2% total gross growth and 16.8% net growth.",
+      "explanation_hi": "आयात पर जीएसटी 40.7% बढ़कर ₹64,697 करोड़ रहा। 22.2% घरेलू, 27.2% कुल सकल और 16.8% शुद्ध वृद्धि है।"
+    },
+    {
+      "id": "q4",
+      "topic": "Banking",
+      "question": "How many free transactions a month does a customer get at his or her own bank's ATMs?",
+      "question_hi": "ग्राहक को अपने बैंक के एटीएम पर हर महीने कितने मुफ़्त लेन-देन मिलते हैं?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "options_hi": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Five free transactions (financial and non-financial) are allowed at own-bank ATMs. At other banks' ATMs the limit is 3 in metros and 5 elsewhere.",
+      "explanation_hi": "अपने बैंक के एटीएम पर पाँच मुफ़्त लेन-देन (वित्तीय और गैर-वित्तीय) मिलते हैं। दूसरे बैंकों के एटीएम पर महानगरों में 3 और अन्य जगह 5 की सीमा है।"
+    },
+    {
+      "id": "q5",
+      "topic": "National",
+      "question": "What is the reference date for Phase II of Census 2027 in Goa, Punjab, Uttar Pradesh and non-snow-bound Uttarakhand?",
+      "question_hi": "गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-हिमाच्छादित क्षेत्रों में जनगणना 2027 के दूसरे चरण की संदर्भ तिथि क्या है?",
+      "options": [
+        "1 December 2026",
+        "5 January 2027",
+        "1 March 2027",
+        "4 January 2027"
+      ],
+      "options_hi": [
+        "1 दिसंबर 2026",
+        "5 जनवरी 2027",
+        "1 मार्च 2027",
+        "4 जनवरी 2027"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reference date is 00:00 hours on 5 January 2027. Enumeration runs from 1 December 2026 to 4 January 2027.",
+      "explanation_hi": "संदर्भ तिथि 5 जनवरी 2027 की रात 00:00 बजे है। गणना 1 दिसंबर 2026 से 4 जनवरी 2027 तक चलेगी।"
+    },
+    {
+      "id": "q6",
+      "topic": "Science & Tech",
+      "question": "Which of these best describes the Chariot-1 Large Language Model launched under the IndiaAI Mission?",
+      "question_hi": "इंडियाएआई मिशन के तहत लॉन्च हुए चैरियट-1 लार्ज लैंग्वेज मॉडल का सबसे सही वर्णन कौन-सा है?",
+      "options": [
+        "An 11-billion-parameter mixture-of-experts model",
+        "A 70-billion-parameter dense model",
+        "A 4-billion-parameter dense model",
+        "A 175-billion-parameter model trained abroad"
+      ],
+      "options_hi": [
+        "11 अरब पैरामीटर वाला मिक्सचर-ऑफ़-एक्सपर्ट्स मॉडल",
+        "70 अरब पैरामीटर वाला डेंस मॉडल",
+        "4 अरब पैरामीटर वाला डेंस मॉडल",
+        "विदेश में प्रशिक्षित 175 अरब पैरामीटर वाला मॉडल"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chariot-1 LLM is an 11-billion-parameter mixture-of-experts model with about 4 billion parameters active per token, pre-trained from scratch in India.",
+      "explanation_hi": "चैरियट-1 एलएलएम 11 अरब पैरामीटर वाला मिक्सचर-ऑफ़-एक्सपर्ट्स मॉडल है, जिसमें हर टोकन पर लगभग 4 अरब पैरामीटर सक्रिय होते हैं; इसे भारत में शुरुआत से प्रशिक्षित किया गया।"
+    },
+    {
+      "id": "q7",
+      "topic": "International Relations",
+      "question": "Where is the Secretariat of the Indian Ocean Rim Association (IORA) located?",
+      "question_hi": "हिंद महासागर रिम एसोसिएशन (आईओआरए) का सचिवालय कहाँ स्थित है?",
+      "options": [
+        "Perth, Australia",
+        "New Delhi, India",
+        "Colombo, Sri Lanka",
+        "Mauritius"
+      ],
+      "options_hi": [
+        "पर्थ, ऑस्ट्रेलिया",
+        "नई दिल्ली, भारत",
+        "कोलंबो, श्रीलंका",
+        "मॉरीशस"
+      ],
+      "correctAnswer": 3,
+      "explanation": "IORA, set up in 1997, has its Secretariat in Mauritius. India chairs IORA for 2025–2027.",
+      "explanation_hi": "1997 में स्थापित आईओआरए का सचिवालय मॉरीशस में है। भारत 2025–2027 के लिए आईओआरए का अध्यक्ष है।"
+    },
+    {
+      "id": "q8",
+      "topic": "Defence",
+      "question": "Before becoming DRDO Chairman, Dr Jagannath Nayak was Director General of which DRDO cluster?",
+      "question_hi": "डीआरडीओ अध्यक्ष बनने से पहले डॉ. जगन्नाथ नायक डीआरडीओ के किस क्लस्टर के महानिदेशक थे?",
+      "options": [
+        "Aeronautical Systems",
+        "Naval Systems & Materials",
+        "Missiles and Strategic Systems",
+        "Life Sciences"
+      ],
+      "options_hi": [
+        "वैमानिकी प्रणाली",
+        "नौसेना प्रणाली और सामग्री",
+        "मिसाइल और सामरिक प्रणाली",
+        "जीवन विज्ञान"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dr Nayak was Director General (Missiles and Strategic Systems), based in Hyderabad.",
+      "explanation_hi": "डॉ. नायक हैदराबाद स्थित महानिदेशक (मिसाइल और सामरिक प्रणाली) थे।"
+    },
+    {
+      "id": "q9",
+      "topic": "Schemes",
+      "question": "Where was NAVYA 2.0 launched on 28 November 2026?",
+      "question_hi": "28 नवंबर 2026 को नव्या 2.0 कहाँ लॉन्च किया गया?",
+      "options": [
+        "Haridwar",
+        "Varanasi",
+        "Bhopal",
+        "Dehradun"
+      ],
+      "options_hi": [
+        "हरिद्वार",
+        "वाराणसी",
+        "भोपाल",
+        "देहरादून"
+      ],
+      "correctAnswer": 0,
+      "explanation": "NAVYA 2.0 was launched in Haridwar, Uttarakhand by Annpurna Devi and Jayant Chaudhary.",
+      "explanation_hi": "नव्या 2.0 को अन्नपूर्णा देवी और जयंत चौधरी ने हरिद्वार, उत्तराखंड में लॉन्च किया।"
+    },
+    {
+      "id": "q10",
+      "topic": "Environment",
+      "question": "Which law was passed in 1986, after the Bhopal gas tragedy?",
+      "question_hi": "भोपाल गैस त्रासदी के बाद 1986 में कौन-सा कानून पारित हुआ?",
+      "options": [
+        "Air (Prevention and Control of Pollution) Act",
+        "Environment (Protection) Act",
+        "Water (Prevention and Control of Pollution) Act",
+        "Wild Life (Protection) Act"
+      ],
+      "options_hi": [
+        "वायु (प्रदूषण निवारण और नियंत्रण) अधिनियम",
+        "पर्यावरण (संरक्षण) अधिनियम",
+        "जल (प्रदूषण निवारण और नियंत्रण) अधिनियम",
+        "वन्यजीव (संरक्षण) अधिनियम"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Environment (Protection) Act came in 1986. The Water Act is from 1974, the Air Act from 1981 and the Wild Life Act from 1972.",
+      "explanation_hi": "पर्यावरण (संरक्षण) अधिनियम 1986 में आया। जल अधिनियम 1974, वायु अधिनियम 1981 और वन्यजीव अधिनियम 1972 का है।"
+    }
+  ]
+}
